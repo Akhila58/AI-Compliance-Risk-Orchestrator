@@ -49,13 +49,7 @@ ai_compliance_orchestrator/
 4.  **Start the server**:
 
     ```bash
-    python ai_compliance_orchestrator/main.py
-    ```
-
-5.  **Run tests**:
-
-    ```bash
-    python -m pytest ai_compliance_orchestrator/test_main.py
+   uvicorn ai_compliance_orchestrator.main:app --reload
     ```
 
 ## Usage
