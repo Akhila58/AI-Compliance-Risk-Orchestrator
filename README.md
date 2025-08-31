@@ -11,7 +11,6 @@ ai_compliance_orchestrator/
     models.py
     utils.py
     __pycache__/
-    test_main.py
     .env
 ```
 
